@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kit": "wiggly-animal-conversations-format-kit",
+  "formatVersion": "0.17.0",
+  "officialFormat": ".",
+  "canonicalSkill": "SKILL.md",
+  "install": "npm ci",
+  "check": "npm run check",
+  "smoke": "npm run smoke",
+  "episodeStart": "node runner.mjs intake --run=<new-id> --source=<supported-accessible-link-or-local-file>",
+  "episodeStatus": "node runner.mjs status --run=<id>",
+  "releaseAcceptance": "Candidate implementation; consult the release acceptance report. Packaging integrity alone does not certify platforms or playback.",
+  "excluded": [
+    "secrets",
+    "node_modules",
+    "agent run caches",
+    "raw user-supplied runtime audio; the approved fixed example MP4s retain their distributable soundtracks",
+    "script-review clips",
+    "download artifacts"
+  ]
+}
